@@ -9,6 +9,15 @@ h1 {
     color: #333;
 }
 
+h2 {
+    color: blue;
+}
+
+p {
+    font-weight: bold;
+}
+
+
 button {
     padding: 10px 20px;
     background-color: #4CAF50;
